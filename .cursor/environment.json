@@ -1,0 +1,10 @@
+{
+  "name": "MLB Betting Analyzer",
+  "install": "npm install && npm --prefix netlify/functions/analyze install && npm --prefix netlify/functions/track-bets install && npm --prefix netlify/functions/test-db install",
+  "terminals": [
+    {
+      "name": "netlify-dev",
+      "command": "npx netlify dev --offline"
+    }
+  ]
+}
